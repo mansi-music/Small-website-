@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mansi Animal World</title>
+    <style>
+        /* 1. Background White */
+        body {
+            background-color: #ffffff;
+            text-align: center;
+            font-family: Arial, sans-serif;
+            padding-top: 30px;
+            margin: 0;
+        }
+
+        /* 2. Purple Heading */
+        h1 {
+            color: purple;
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            color: #222222;
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        /* 3. Do Pandas jo idhar-udhar bhagenge */
+        .panda-container {
+            margin: 40px 0;
+        }
+
+        .panda {
+            font-size: 70px;
+            display: inline-block;
+            animation: bhago 2.5s infinite ease-in-out;
+        }
+
+        /* Running Animation Effect */
+        @keyframes bhago {
+            0% { transform: translateX(-70px); }
+            50% { transform: translateX(70px); }
+            100% { transform: translateX(-70px); }
+        }
+
+        /* 4. Purple Button jo Google khole */
+        .btn {
+            display: inline-block;
+            background-color: purple;
+            color: white;
+            padding: 14px 28px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+            box-shadow: 0px 4px 10px rgba(128, 0, 128, 0.3);
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+
+        /* Hover Effect for Button */
+        .btn:hover {
+            background-color: darkviolet;
+            box-shadow: 0px 6px 15px rgba(128, 0, 128, 0.5);
+            transform: scale(1.05);
+        }
+
+        /* Active/Clicked Effect */
+        .btn:active {
+            transform: scale(0.98);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 24px;
+            }
+
+            p {
+                font-size: 16px;
+            }
+
+            .panda {
+                font-size: 50px;
+            }
+
+            .btn {
+                padding: 12px 24px;
+                font-size: 16px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 20px;
+            }
+
+            p {
+                font-size: 14px;
+            }
+
+            .panda {
+                font-size: 40px;
+            }
+
+            .btn {
+                padding: 10px 20px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Mera Animal World 🐼</h1>
+    
+    <!-- Do Panda idhar-udhar bhagte hue -->
+    <div class="panda-container">
+        <span class="panda">🐼 🐼</span>
+    </div>
+    
+    <p>Niche button par click karke Google par jayein!</p>
+    
+    <!-- Proper Google link button -->
+    <a href="https://www.google.com" target="_blank" class="btn">
+        Google par Jao!
+    </a>
+
+</body>
+</html
